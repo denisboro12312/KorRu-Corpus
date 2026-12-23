@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "korru-corpus"
+version = "0.4.0"
+description = "Учебное ядро русско-корейского параллельного корпуса"
+requires-python = ">=3.11"
+dependencies = ["pymorphy3==2.0.6", "kiwipiepy==0.26.0", "pandas==2.2.3", "lark==1.2.2"]
+
+[tool.setuptools.packages.find]
+include = ["korru*"]
